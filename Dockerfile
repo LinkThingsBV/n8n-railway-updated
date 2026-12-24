@@ -1,3 +1,3 @@
-FROM n8nio/n8n:2.50.18
+FROM n8nio/n8n:2.50.20
 
 USER root
